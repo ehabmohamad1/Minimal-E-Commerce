@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair:ital,wght@0,300..900;1,300..900&family=Poppins:wght@100;200;300;400;500;600;700;800;900&display=swap"
+        rel="stylesheet">
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link href="./output.css" rel="stylesheet">
+    <title>All Products</title>
+</head>
+
+<body>
+    <header class="bg-bg-white py-5 shadow-soft sticky top-0 z-50">
+        <div class="container mx-auto px-4">
+            <nav class="flex justify-between items-center">
+                <a class="flex items-center gap-2.5" href="#home">
+                    <div
+                        class="bg-bg-accent text-secondary w-10 h-10 text-xl rounded-full flex justify-center items-center">
+                        <i class="fa-solid fa-house" aria-hidden="true"></i>
+                    </div>
+                    <span class="text-primary font-heading font-bold text-2xl md:text-3xl">Minimal</span>
+                </a>
+                <ul class="hidden lg:flex items-center">
+                    <li class="ml-10"><a href="index.html" class="nav-link">Home</a></li>
+                    <li class="ml-10"><a href="#about" class="nav-link">About</a></li>
+                    <li class="relative ml-10">
+                        <a href="#products" class="nav-link">Products</a>
+                        <span
+                            class="bg-secondary text-bg-white py-0.5 px-2 rounded-3xl text-sm absolute -top-4 -right-6">New</span>
+                    </li>
+                    <li class="ml-10"><a href="#category" class="nav-link">Category</a>
+                    </li>
+                    <li class="ml-10"><a href="#contact" class="nav-link">Contact</a>
+                    </li>
+                </ul>
+                <div class="search hidden lg:block min-w-[240px] relative">
+                    <i class="fa-solid fa-magnifying-glass text-text-light absolute left-2.5 top-1/2 -translate-y-1/2 mr-2.5"
+                        aria-hidden="true"></i>
+                    <input type="search"
+                        class="w-full py-2.5 pr-5 pl-8 border border-border-light focus:outline-none focus:ring-1 focus:ring-secondary rounded-3xl"
+                        placeholder="Search products...">
+                </div>
+                <div class="icons flex items-center gap-2 md:gap-4">
+                    <button class="btn-icons text-sm text-primary relative">
+                        <i class="fa-solid fa-bag-shopping" aria-hidden="true"></i>
+                        <span
+                            class="w-5 h-5 bg-secondary text-bg-white rounded-full text-xs flex justify-center items-center absolute -top-3.5 transition duration-300">0</span>
+                    </button>
+                    <button class="btn-icons text-sm text-primary">
+                        <i class="fa-solid fa-user" aria-hidden="true"></i>
+                    </button>
+                    <button class="lg:hidden">
+                        <i class="fa-solid fa-bars text-2xl" aria-hidden="true"></i>
+                    </button>
+                </div>
+            </nav>
+        </div>
+    </header>
+    <section class="py-20">
+        <div class="container mx-auto px-4">
+            <div class="section-title">
+                <h2 class="text-text-dark font-heading font-bold text-center text-3xl md:text-[40px] mb-14">All Products
+                </h2>
+            </div>
+            <div class="container-cards mb-8 grid gap-6 grid-cols-1 sm:grid-cols-2 lg:grid-cols-4">
+                <div class="product-card group">
+                    <img src="images/chairA-2.png" alt="White Chair"
+                        class="w-full rounded-t-2xl transition-transform duration-300 group-hover:scale-105">
+                    <div class="info-card p-6">
+                        <span class="text-secondary text-sm font-semibold uppercase tracking-wider mb-2">Chairs</span>
+                        <h3 class="text-lg font-semibold mb-2">Elegant Lounge Chair</h3>
+                        <p class="text-primary text-lg font-bold mb-4">$349</p>
+                        <button class="btn-primary w-full p-3 gap-2">
+                            <i class="fa-solid fa-cart-shopping"></i>
+                            Add to Cart
+                        </button>
+                    </div>
+                </div>
+                <div class="product-card group">
+                    <img src="images/table-coffee-2.jpg" alt="Green Tables"
+                        class="w-full rounded-t-2xl transition-transform duration-300 group-hover:scale-105">
+                    <div class="info-card p-6">
+                        <span class="text-secondary text-sm font-semibold uppercase tracking-wider mb-2">Tables</span>
+                        <h3 class="text-lg font-semibold mb-2">Oak Coffee Table</h3>
+                        <p class="text-primary text-lg font-bold mb-4">$499</p>
+                        <button class="btn-primary w-full p-3 gap-2">
+                            <i class="fa-solid fa-cart-shopping"></i>
+                            Add to Cart
+                        </button>
+                    </div>
+                </div>
+                <div class="product-card group">
+                    <img src="images/Sofas (1).avif" alt="sofas Image"
+                        class="w-full rounded-t-2xl transition-transform duration-300 group-hover:scale-105">
+                    <div class="info-card p-6">
+                        <span class="text-secondary text-sm font-semibold uppercase tracking-wider mb-2">Sofas</span>
+                        <h3 class="text-lg font-semibold mb-2">Minimalist Sofa</h3>
+                        <p class="text-primary text-lg font-bold mb-4">$1,299</p>
+                        <button class="btn-primary w-full p-3 gap-2">
+                            <i class="fa-solid fa-cart-shopping"></i>
+                            Add to Cart
+                        </button>
+                    </div>
+                </div>
+                <div class="product-card group">
+                    <img src="images/chair-blue.jpg" alt="White Chair"
+                        class="w-full rounded-t-2xl transition-transform duration-300 group-hover:scale-105">
+                    <div class="info-card p-6">
+                        <span class="text-secondary text-sm font-semibold uppercase tracking-wider mb-2">Chairs</span>
+                        <h3 class="text-lg font-semibold mb-2">Modern Accent Chair</h3>
+                        <p class="text-primary text-lg font-bold mb-4">$400</p>
+                        <button class="btn-primary w-full p-3 gap-2">
+                            <i class="fa-solid fa-cart-shopping"></i>
+                            Add to Cart
+                        </button>
+                    </div>
+                </div>
+                <div class="product-card group">
+                    <img src="images/31210_5-768x512.jpg" alt="Sofa"
+                        class="w-full rounded-t-2xl transition-transform duration-300 group-hover:scale-105">
+                    <div class="info-card p-6">
+                        <span class="text-secondary text-sm font-semibold uppercase tracking-wider mb-2">Sofa</span>
+                        <h3 class="text-lg font-semibold mb-2">Modern Accent Chair</h3>
+                        <p class="text-primary text-lg font-bold mb-4">$400</p>
+                        <button class="btn-primary w-full p-3 gap-2">
+                            <i class="fa-solid fa-cart-shopping"></i>
+                            Add to Cart
+                        </button>
+                    </div>
+                </div>
+                <div class="product-card group">
+                    <img src="images/Bedroom-2.jpg" alt="Bedroom"
+                        class="w-full rounded-t-2xl transition-transform duration-300 group-hover:scale-105">
+                    <div class="info-card p-6">
+                        <span class="text-secondary text-sm font-semibold uppercase tracking-wider mb-2">Bedroom</span>
+                        <h3 class="text-lg font-semibold mb-2">Modern Accent Bedroom</h3>
+                        <p class="text-primary text-lg font-bold mb-4">$999</p>
+                        <button class="btn-primary w-full p-3 gap-2">
+                            <i class="fa-solid fa-cart-shopping"></i>
+                            Add to Cart
+                        </button>
+                    </div>
+                </div>
+                <div class="product-card group">
+                    <img src="images/chair-black-2.jpg" alt="black Chair"
+                        class="w-full rounded-t-2xl transition-transform duration-300 group-hover:scale-105">
+                    <div class="info-card p-6">
+                        <span class="text-secondary text-sm font-semibold uppercase tracking-wider mb-2">Chair</span>
+                        <h3 class="text-lg font-semibold mb-2">Velvet Accent Chair</h3>
+                        <p class="text-primary text-lg font-bold mb-4">$499</p>
+                        <button class="btn-primary w-full p-3 gap-2">
+                            <i class="fa-solid fa-cart-shopping"></i>
+                            Add to Cart
+                        </button>
+                    </div>
+                </div>
+                <div class="product-card group">
+                    <img src="images/chairC.png" alt="sofa"
+                        class="w-full rounded-t-2xl transition-transform duration-300 group-hover:scale-105">
+                    <div class="info-card p-6">
+                        <span class="text-secondary text-sm font-semibold uppercase tracking-wider mb-2">Sofa</span>
+                        <h3 class="text-lg font-semibold mb-2">Modern Accent Sofa</h3>
+                        <p class="text-primary text-lg font-bold mb-4">$599</p>
+                        <button class="btn-primary w-full p-3 gap-2">
+                            <i class="fa-solid fa-cart-shopping"></i>
+                            Add to Cart
+                        </button>
+                    </div>
+                </div>
+                <div class="product-card group">
+                    <img src="images/chaire-2.jpg" alt="White Chair"
+                        class="w-full rounded-t-2xl transition-transform duration-300 group-hover:scale-105">
+                    <div class="info-card p-6">
+                        <span class="text-secondary text-sm font-semibold uppercase tracking-wider mb-2">Chairs</span>
+                        <h3 class="text-lg font-semibold mb-2">Scandinavian Lounge Chair</h3>
+                        <p class="text-primary text-lg font-bold mb-4">$549</p>
+                        <button class="btn-primary w-full p-3 gap-2">
+                            <i class="fa-solid fa-cart-shopping"></i>
+                            Add to Cart
+                        </button>
+                    </div>
+                </div>
+                <div class="product-card group">
+                    <img src="images/table-coffee-2.jpg" alt="Table Coffee"
+                        class="w-full rounded-t-2xl transition-transform duration-300 group-hover:scale-105">
+                    <div class="info-card p-6">
+                        <span class="text-secondary text-sm font-semibold uppercase tracking-wider mb-2">Table</span>
+                        <h3 class="text-lg font-semibold mb-2">Modern Table</h3>
+                        <p class="text-primary text-lg font-bold mb-4">$300</p>
+                        <button class="btn-primary w-full p-3 gap-2">
+                            <i class="fa-solid fa-cart-shopping"></i>
+                            Add to Cart
+                        </button>
+                    </div>
+                </div>
+                <div class="product-card group">
+                    <img src="images/room-2.jpg" alt="room"
+                        class="w-full rounded-t-2xl transition-transform duration-300 group-hover:scale-105">
+                    <div class="info-card p-6">
+                        <span class="text-secondary text-sm font-semibold uppercase tracking-wider mb-2">yellow
+                            chair</span>
+                        <h3 class="text-lg font-semibold mb-2">Modern chair</h3>
+                        <p class="text-primary text-lg font-bold mb-4">$200</p>
+                        <button class="btn-primary w-full p-3 gap-2">
+                            <i class="fa-solid fa-cart-shopping"></i>
+                            Add to Cart
+                        </button>
+                    </div>
+                </div>
+                <div class="product-card group">
+                    <img src="images/ديكور-مودرن-للصالة-فخم-1024x640-2.jpg" alt="salon"
+                        class="w-full rounded-t-2xl transition-transform duration-300 group-hover:scale-105">
+                    <div class="info-card p-6">
+                        <span class="text-secondary text-sm font-semibold uppercase tracking-wider mb-2">sofa</span>
+                        <h3 class="text-lg font-semibold mb-2">Modern sofa</h3>
+                        <p class="text-primary text-lg font-bold mb-4">$999</p>
+                        <button class="btn-primary w-full p-3 gap-2">
+                            <i class="fa-solid fa-cart-shopping"></i>
+                            Add to Cart
+                        </button>
+                    </div>
+                </div>
+            </div>
+            <div>
+                <ul class="flex justify-center items-center gap-4">
+                    <li
+                        class="bg-secondary w-9 h-9 font-bold border border-slate-300 flex justify-center items-center transition duration-300 cursor-pointer text-white">
+                        1</li>
+                    <li
+                        class="text-text-dark w-9 h-9 font-bold border border-slate-300 flex justify-center items-center transition duration-300 cursor-pointer hover:bg-secondary hover:text-white">
+                        2</li>
+                    <li
+                        class="text-text-dark w-9 h-9 font-bold border border-slate-300 flex justify-center items-center transition duration-300 cursor-pointer hover:bg-secondary hover:text-white">
+                        3</li>
+                    <li
+                        class="text-text-dark w-9 h-9 font-bold border border-slate-300 flex justify-center items-center transition duration-300 cursor-pointer hover:bg-secondary hover:text-white">
+                        4</li>
+                    <li
+                        class="text-text-dark w-9 h-9 font-bold border border-slate-300 flex justify-center items-center transition duration-300 cursor-pointer hover:bg-secondary hover:text-white">
+                        <i class="fa-solid fa-arrow-right-long"></i>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </section>
+    <footer id="contact" class="pt-20 pb-8 bg-text-dark text-white">
+        <div class="container mx-auto px-4">
+            <div class="grid grid-cols-1 gap-8 text-center md:grid-cols-3 md:text-left lg:grid-cols-4">
+                <div>
+                    <a class="flex items-center justify-center md:justify-start gap-2.5 mb-4" href="#home">
+                        <div
+                            class="bg-bg-accent text-secondary w-10 h-10 text-xl rounded-full flex justify-center items-center">
+                            <i class="fa-solid fa-house" aria-hidden="true"></i>
+                        </div>
+                        <span class="text-primary font-heading font-bold text-2xl md:text-3xl">Minimal</span>
+                    </a>
+                    <p class="text-foot text-[15px] mb-4">Premium furniture for modern living. Crafted with care,
+                        designed
+                        for life.
+                    </p>
+                    <ul class="links flex justify-center gap-4 md:justify-start">
+                        <li
+                            class="circle-bg bg-bg-social text-white text-[16px] hover:bg-bg-accent hover:text-text-dark">
+                            <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+                        </li>
+                        <li
+                            class="circle-bg bg-bg-social text-white text-[16px] hover:bg-bg-accent hover:text-text-dark">
+                            <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                        </li>
+                        <li
+                            class="circle-bg bg-bg-social text-white text-[16px] hover:bg-bg-accent hover:text-text-dark">
+                            <a href="#"><i class="fa-brands fa-pinterest"></i></a>
+                        </li>
+                        <li
+                            class="circle-bg bg-bg-social text-white text-[16px] hover:bg-bg-accent hover:text-text-dark">
+                            <a href="#"><i class="fa-brands fa-x-twitter"></i></a>
+                        </li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="text-lg font-semibold mb-3">Shop</h3>
+                    <ul>
+                        <li><a href="#" class="style-links">All Products</a></li>
+                        <li><a href="#" class="style-links">New Arrivals</a></li>
+                        <li><a href="#" class="style-links">Living Room</a></li>
+                        <li><a href="#" class="style-links">Dining Room</a></li>
+                        <li><a href="#" class="style-links">Bedroom</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="text-lg font-semibold mb-3">Company</h3>
+                    <ul>
+                        <li><a href="#" class="style-links">About Us</a></li>
+                        <li><a href="#" class="style-links">Contact</a></li>
+                        <li><a href="#" class="style-links">Careers</a></li>
+                        <li><a href="#" class="style-links">Press</a></li>
+                        <li><a href="#" class="style-links">Sustainability</a>
+                        </li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="text-lg font-semibold mb-3">Support</h3>
+                    <ul>
+                        <li><a href="#" class="style-links">FAQ</a></li>
+                        <li><a href="#" class="style-links">Shipping</a></li>
+                        <li><a href="#" class="style-links">Returns</a></li>
+                        <li><a href="#" class="style-links">Warranty</a></li>
+                        <li><a href="#" class="style-links">Contact Support</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom text-foot pt-8 border-t border-white/15 text-center">
+                <p>© 2026 Minimal Furniture. All rights reserved. Built by Ehab Mohamed</p>
+            </div>
+        </div>
+    </footer>
+</body>
+
+</html>
